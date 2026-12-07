@@ -2,7 +2,7 @@
   <img src="Mini%20Projects%20Banner.svg" alt="Mini Projects Banner" width="800" />
 </p>
 
-<h1 align="center">Mini Projects</h1>
+<h1></h1>
 
 <p align="center">
   Welcome to my very first public repository! A growing collection of fun, beginner-friendly Python scripts and mini-projects built while learning and exploring programming.
