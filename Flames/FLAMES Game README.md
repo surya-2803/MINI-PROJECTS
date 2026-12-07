@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="[https://share.google/rehzbwd1qqogmevci](https://www.google.com/imgres?imgurl=https://m.media-amazon.com/images/M/MV5BYTNiOTQxYWYtMTU1ZC00Zjc3LTgxYWQtZDBkNThhZjY1ZGNhXkEyXkFqcGc@._V1_QL75_UX388_.jpg&tbnid=NNdlMbp6cpKYDM&vet=1&imgrefurl=https://www.imdb.com/title/tt7927936/mediaindex/&docid=5ETnFxlWscyqyM&w=388&h=218&hl=en-GB&source=sh/x/im/m1/4&kgs=11e9bf9a30f1f920&shem=epsd1,nisbtsa2,nisbtsal,rimspwouoe&utm_source=epsd1,nisbtsa2,nisbtsal,rimspwouoe,sh/x/im/m1/4#sv=CAMSZBoyKhBlLTg5YVl2Ukt2eF9pX1BNMg44OWFZdlJLdnhfaV9QTToOR0EzM3hXREpocmNJdE0gBCokCg5OTmRsTWJwNmNwS1lETRIQZS04OWFZdlJLdnhfaV9QTRgAMAFKBAgBEAIYByCphrzvCEoIEAIYASACKAE)" alt="FLAMES Game Banner" width="650" />
-</p>
-
 <h1 align="center">FLAMES</h1>
 
 <p align="center">
