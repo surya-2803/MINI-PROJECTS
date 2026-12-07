@@ -22,7 +22,6 @@
 - [Projects List](#projects-list)
 - [Getting Started](#getting-started)
 - [Repository Structure](#repository-structure)
-- [Roadmap](#roadmap)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -74,16 +73,6 @@ MINI-PROJECTS/
     ├── flames.py
     └── FLAMES Game README.md
 ```
-
----
-
-## Roadmap
-
-- [x] Publish my first public GitHub repository
-- [x] Add **FLAMES** CLI game
-- [ ] Add Number Guessing / Rock-Paper-Scissors game
-- [ ] Add a simple CLI To-Do List or Password Generator
-- [ ] Organize future projects into folders with individual READMEs
 
 ---
 
