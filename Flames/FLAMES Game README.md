@@ -1,104 +1,82 @@
-<h1 align="center">FLAMES</h1>
+# FLAMES Relationship Calculator
 
-<p align="center">
-  A classic pen-and-paper relationship compatibility game implemented in Python.
-</p>
+![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![Status](https://img.shields.io/badge/Status-Complete-brightgreen.svg)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" alt="Python 3.x" />
-  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" />
-  <img src="https://img.shields.io/badge/Interface-CLI-lightgrey" alt="CLI Interface" />
-</p>
+A fun, interactive command-line Python script based on the classic childhood paper-and-pencil game **FLAMES**. Enter two names to discover the predicted relationship between them!
 
 ---
 
 ## Table of Contents
-- [About the Game](#about-the-game)
+- [What is FLAMES?](#what-is-flames)
 - [How It Works](#how-it-works)
-- [Getting Started](#getting-started)
-- [Example Run](#example-run)
-- [Project Structure](#project-structure)
+- [Prerequisites](#prerequisites)
+- [How to Run](#how-to-run)
+- [Example Usage](#example-usage)
+- [Notes & Limitations](#notes--limitations)
 - [Contributing](#contributing)
 - [License](#license)
 
 ---
 
-## About the Game
+## What is FLAMES?
 
-**FLAMES** is a popular childhood word game used to predict the relationship between two people based on the letters in their names. Each letter in **FLAMES** stands for a relationship outcome:
+**FLAMES** is a popular game used to determine the relationship status between two people based on the letters in their names. The acronym stands for:
 
-| Letter | Meaning |
-| :--- | :--- |
-| **F** | Friends |
-| **L** | Lovers |
-| **A** | Affectionate |
-| **M** | Marriage |
-| **E** | Enemies |
-| **S** | Siblings |
-
----
+* **F** - Friends
+* **L** - Lovers
+* **A** - Affectionate
+* **M** - Marriage
+* **E** - Enemies
+* **S** - Siblings
 
 ## How It Works
 
-1. **Input Names:** Enter two single-word names (spaces are not allowed).
-2. **Cancel Common Letters:** Matching characters between both names are removed one-for-one.
-3. **Count Remaining Letters:** The total number of leftover characters is calculated.
-4. **Elimination Loop:** Starting from `F`, the script counts through `F-L-A-M-E-S` using the remaining letter count and eliminates the letter it lands on, repeating until only one letter remains.
+1. **Input:** The program asks for two names (without spaces).
+2. **Letter Cancellation:** It compares both names and removes all matching letters between them.
+3. **Count:** It counts the total number of remaining unmatched letters.
+4. **Elimination:** Using the count of remaining letters, it repeatedly cycles through the letters `F-L-A-M-E-S` and eliminates one letter at a time until only a single letter remains.
+5. **Result:** The final remaining letter reveals the relationship outcome.
 
----
+## Prerequisites
 
-## Getting Started
+* **Python 3.x** installed on your system. No external libraries or dependencies are required.
 
-### Prerequisites
-* Python 3.6 or higher
+## How to Run
 
-### Run the Script
-1. Clone the repository or download `flames.py`:
-   ```bash
-   git clone https://github.com/your-username/flames.git
-   cd flames
-   ```
-2. Run the program:
-   ```bash
-   python flames.py
-   ```
+1. Clone or download this repository, or save the code in a file named `flames.py`.
+2. Open your terminal or command prompt.
+3. Navigate to the directory where `flames.py` is located.
+4. Run the script using the following command:
 
----
+```bash
+python flames.py
+```
 
-## Example Run
+## Example Usage
 
 ```text
 Type yes to try FLAMES or no to exit: yes
-Enter the first name (without any space) : alex
-Enter the second name (without any space) : sam
-['l', 'e', 'x', 's', 'm'] Letters= 5
-The realtionship is E: Enemies
+Enter the first name (without any space) : Romeo
+Enter the second name (without any space) : Juliet
+['r', 'm', 'o', 'j', 'u', 'l', 'i', 't'] Letters= 8
+The realtionship is A: Affectionate
 
 Type yes to try FLAMES or no to exit: no
 Thank You for your Time
 ```
 
----
+## Notes & Limitations
 
-## Project Structure
-
-```text
-flames/
-├── flames.py        # Main CLI game script
-└── README.md        # Project documentation
-```
-
----
+* **No Spaces Allowed:** Make sure to enter single names without spaces (e.g., `John` instead of `John Doe`), as the script will prompt you to try again if a space is detected.
+* **Identical Names:** If both names contain the exact same letters (resulting in `0` remaining letters), the program will playfully notify you before defaulting to the last letter in the list (`S - Siblings`).
+* *Disclaimer: This game is purely for entertainment purposes!*
 
 ## Contributing
 
-Contributions are welcome! Feel free to fork the repository and submit a pull request for improvements such as:
-* Supporting full names with spaces
-* Fixing minor output typos (e.g., `realtionship` → `relationship`)
-* Adding a GUI or web interface
-
----
+Contributions, issues, and feature requests are welcome! Feel free to fork the repository and submit a pull request if you'd like to add features like full-name support or a GUI.
 
 ## License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+This project is open-source and available under the [MIT License](https://opensource.org/licenses/MIT).
