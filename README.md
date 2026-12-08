@@ -84,4 +84,4 @@ Since this is my first public repository, feedback, tips, and suggestions are su
 
 ## License
 
-This repository is open-source and available under the **MIT License**.
+This repository is open-source and available under the **[MIT License](LICENSE/)**.
